@@ -1,0 +1,169 @@
+# ============================================
+# ROS 2 WORKSPACE BUILD ARTIFACTS
+# ============================================
+# These folders are regenerated every time you run 'colcon build'
+# They should NEVER be committed to git (they're huge and machine-specific)
+build/
+install/
+log/
+
+# ============================================
+# PYTHON CACHE & COMPILED FILES
+# ============================================
+# Python bytecode (regenerated automatically)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+.eggs/
+
+# PyInstaller cache
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# Virtual environments (NEVER commit a venv)
+venv/
+ENV/
+env/
+.venv/
+
+# Environments
+.env
+.venv
+
+# ============================================
+# AI/ML MODEL FILES (CRITICAL!)
+# ============================================
+# YOLO weights are downloaded automatically by Ultralytics (~6MB each)
+# They are large binaries that belong in a model registry, not git
+*.pt
+*.pth
+*.onnx
+*.weights
+*.bin
+*.safetensors
+
+# Ollama model storage (if you accidentally put it in the workspace)
+ollama/
+models/
+
+# ============================================
+# IDE & EDITOR FILES
+# ============================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# OS-SPECIFIC FILES
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============================================
+# ROS 2 SPECIFIC
+# ============================================
+# Colcon metadata
+.colcon/
+COLCON_IGNORE
+
+# Ament index (regenerated on build)
+ament_index/
+
+# Launch file temporary outputs
+*.log
+
+# ============================================
+# SENSITIVE / LOCAL CONFIG
+# ============================================
+# API keys, tokens, credentials
+*.env.local
+*.secret
+*.key
+*.pem
+
+# Local configuration overrides
+config.local.yaml
+config.local.json
+
+# ============================================
+# DOCUMENTATION BUILD OUTPUTS
+# ============================================
+# Sphinx, MkDocs, Doxygen outputs
+docs/_build/
+site/
+doxygen_output/
+
+# ============================================
+# MISCELLANEOUS
+# ============================================
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Type checking
+.pyre/
+.pytype/
+cython_debug/
+
+# Byte-compiled or optimized / accelerated modules
+*.so
+*.o
+*.obj
