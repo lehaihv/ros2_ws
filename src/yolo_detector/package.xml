@@ -4,7 +4,7 @@
   <name>yolo_detector</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="69892340+lehaihv@users.noreply.github.com">Hai LE</maintainer>
+  <maintainer email="hv@users.noreply.github.com"></maintainer>
   <license>TODO: License declaration</license>
 
   <depend>rclpy</depend>
